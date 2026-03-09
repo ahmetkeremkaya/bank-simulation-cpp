@@ -1,6 +1,7 @@
+
 # Bank Simulation System
 
-A discrete event-driven bank simulation implemented in C++ as part of METU CENG213 (Data Structures) coursework.
+A discrete event-driven bank simulation implemented in C++.
 
 ## Overview
 
@@ -37,4 +38,4 @@ g++ -o bank main.cpp Bank.cpp Entities.cpp
 
 ## Tech Stack
 
-Language: C++ | Course: CENG213 - Data Structures, METU
+Language: C++ | University: METU
